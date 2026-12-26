@@ -11,8 +11,11 @@
 
 ## Active Projects
 👉 AI Analytics Dashboard(FeedbackIQ)
-👉 AI Nutrition Assistant (VisualChef) 
+
+👉 AI Nutrition Assistant (VisualChef)
+
 👉 Payroll System (Tinywagev2) 
+
 
 ## 🤝 Let's connect
 [Twitter](https://x.com/SinghAILabs)
