@@ -1,24 +1,18 @@
 # Hi, I'm Shivam 👋
-🚀 Currently building ML apps in public
-💡 Interested in SaaS, GenAI, Data Analytics
-🎯 Goal: Research role in ml
+🚀 Currently building ML/AI apps in public
+💡 Interested in SaaS, GenAI, ML, DL. 
+🎯 Goal: Research role in ml, Saas.
 
 ## 🧠 Tech Stack
-React • Node • Python • FastAPI • Go • SQL • MongoDB • ML • Android
-
-## 🔥 Featured Projects
-👉 AI Analytics Dashboard  
-👉 ML Prediction System  
-👉 Scalable Auth System  
+• Node • Python • FastAPI • SQL • MongoDB • ML/DL • JS/NextJS
 
 ## 📈 Currently Learning
-Statistics intuition • System design • Advanced ML deployment
+• Advanced ML deployment
 
 ## Active Projects
-👉 AI Analytics Dashboard(FeedbackIQ) 
-👉 AI Nutrition Assistant (NutriAI) 
-👉 Payroll System (SnapWage) 
+👉 AI Analytics Dashboard(FeedbackIQ)
+👉 AI Nutrition Assistant (VisualChef) 
+👉 Payroll System (Tinywagev2) 
 
 ## 🤝 Let's connect
-[Portfolio](https://hqlogic.tech)
 [Twitter](https://x.com/SinghAILabs)
